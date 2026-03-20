@@ -1,0 +1,131 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo animado */
+body {
+  font-family: Arial, sans-serif;
+  animation: fundoAnimado 12s infinite alternate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Gradiente mais suave */
+@keyframes fundoAnimado {
+  0% { background: linear-gradient(135deg, #1a002b, #3c0147); }
+  50% { background: linear-gradient(135deg, #2b0050, #5b0a91); }
+  100% { background: linear-gradient(135deg, #3a0070, #8410e2); }
+}
+
+/* Cabeçalho */
+#cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #e0e7ff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #a855f7;
+}
+
+/* Conteúdo */
+.conteudo {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Grid melhorado */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cards mais bonitos */
+.item {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.item:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+/* Botão melhorado */
+.botao {
+  display: block;
+  margin: 30px auto;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #9333ea, #c084fc);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #a855f7, #d8b4fe);
+}
+
+.botao:active {
+  transform: scale(0.95);
+}
+
+/* Rodapé */
+#rodape {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.5);
+  color: #ddd;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  #cabecalho {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .menu a {
+    display: block;
+    margin: 5px 0;
+  }
+}
